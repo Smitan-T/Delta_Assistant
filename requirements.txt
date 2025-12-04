@@ -1,0 +1,14 @@
+# Core
+SpeechRecognition
+pyaudio
+pygame
+piper-tts
+onnxruntime
+
+# UI
+numpy
+opencv-python
+Pillow
+
+# LLM client
+ollama

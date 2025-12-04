@@ -1,0 +1,5 @@
+{
+    "voice_model": "en_GB-northern_english_male-medium.onnx",
+    "voice_config": "en_GB-northern_english_male-medium.onnx.json",
+    "speech_speed": 0.9
+}
